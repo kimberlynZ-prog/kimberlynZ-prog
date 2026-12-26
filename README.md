@@ -1,24 +1,11 @@
-# Hola 👋 Soy Kimberlyn
+# Hola, soy Kimberlyn Zerpa
 
-💻 Full Stack Developer.
+Full Stack Developer. Desarrollo aplicaciones web empresariales con Java, Spring Boot, Angular y React.
 
-🚀 Tecnologías y herramientas:
-- React
-- JavaScript
-- Python
-- Flask
-- MySQL
-- HTML5
-- CSS3
-- Git & GitHub
+Experiencia en plataformas de monitoreo satelital GPS, gestión comercial e inventario, facturación e informes, con APIs REST, PostgreSQL, MySQL, Docker y AWS.
 
-📌 Proyecto destacado:
-Aplicación web para gestionar listas de supermercado con autenticación de usuarios, roles, administración de productos e integración de IA para generación de recetas.
+Tecnologías: Java · Spring Boot · Angular · React · JavaScript · TypeScript · PostgreSQL · MySQL · Docker · Git
 
-🛠 Actualmente sigo aprendiendo y mejorando mis habilidades en desarrollo frontend y backend.
-
-📫 Contacto:
-- LinkedIn: linkedin.com/in/kimberlyn-zerpa-3a2643399
+Contacto:
+- LinkedIn: https://www.linkedin.com/in/kimberlyn-zerpa
 - Email: kimberlynlzerpa@gmail.com
-
-✨ Siempre buscando nuevas oportunidades para crecer como desarrolladora.
